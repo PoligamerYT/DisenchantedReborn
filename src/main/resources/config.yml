@@ -1,0 +1,219 @@
+# USE-ECONOMY: Set to TRUE to charge money (requires Vault), set to FALSE to charge XP Levels
+# CAN-DISENCHANT-BOOKS: Set to TRUE to make player able to disenchant enchanted books
+# REQUIRE-BOOK-AND-QUILL: Set to TRUE to require the player to have a book and quill to write the removed enchantment to,
+# the book and quill will be taken from them and turned into an enchanted book, set to FALSE to disable this, and just
+# give the player an enchanted book when disenchanting
+# DISENCHANTING-BLOCK: The block players will interact with to disenchant items using this plugin, MUST BE ALL CAPS WITH
+# UNDERSCORES FOR SPACES
+# ANNOUNCE-UPDATES: Alert players that have a specific permission that an update is available on Spigot for this plugin
+# when they join
+# DEFAULT-COSTS: In Case There Is An Enchant That Not Have A Level Price Specify, But The Level Is In This List It Will Use That
+# DEFAULT-COST: In Case There Is An Enchant That Not Have A Level Price Specify In The DEFAULT-COSTS List It Will Use This One
+# DISABLED-ENCHANTS: Enchants That Can Not Be Removed At All, These MUST BE ALL LOWERCASE WITH UNDERSCORE FOR SPACES
+# BANNED-ITEMS: Items Here Will Not Be Permitted To Be Disenchanted (A good use of this would be crate keys that are
+# enchanted) MUST BE ALL UPPERCASE! WITH UNDERSCORES FOR SPACES
+# ENCHANTMENTS: In this section resides all the enchantments in the game at the time of development as well as each level
+# that item can have by default (without unsafe enchantments turned on).
+# ---------------------------------------------------------------------------------------------------------------------
+# | NOTE: THEORETICALLY if a new enchantment is added to the game, you should be able to manually enter the           |
+# | enchantments 'common name' (what you see on the items lore screen in game), in the same format as the currently   |
+# | listed enchantments, as well as all of its safe enchantment levels, and the corresponding cost you desire them to |
+# | have and the plugin will read that and handle it as if it was coded in to the plugin on release. This feature is  |
+# | untested as of release to having all current enchantments already listed in the configuration file. If you do     |
+# | decide to use this theoretical feature on your server, I recommend saving a backup of the config before doing so  |
+# | just to be safe.                                                                                                  |
+# |                                                                                                                   |
+# | Also theoretically if you desire to have unsafe enchantments enabled on your server, you can manually add those   |
+# | up to as high as you wish them to be able to obtain through disenchanting via this plugin. This is also wholly    |
+# | untested, so again, make sure to save a backup of your functioning config file before making edits like that.     |
+# |                                                                                                                   |
+# | If you test or have tested these theoretical features, please message me on Discord: PoliZZZ, or on               |
+# | SpigotMC: PoligamerYT, and let me know if it worked, didn't work, or didn't work as expected. I value that input  |
+# | from you the community to continue making my plugins better and more advanced.                                    |
+# ---------------------------------------------------------------------------------------------------------------------
+use-economy: false
+can-disenchant-books: false
+require-book-and-quill: true
+disenchanting-block: ENCHANTING_TABLE
+announce-updates: true
+default-costs:
+  '1': 10
+  '2': 20
+  '3': 30
+  '4': 40
+  '5': 50
+default-cost: 10
+disabled-enchants: []
+banned-items: []
+enchantments:
+  aqua_affinity:
+    '1': 10
+  bane_of_arthropods:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  blast_protection:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  channeling:
+    '1': 10
+  binding_curse:
+    '1': 100
+  vanishing_curse:
+    '1': 100
+  depth_strider:
+    '1': 10
+    '2': 20
+    '3': 30
+  efficiency:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  feather_falling:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  fire_aspect:
+    '1': 10
+    '2': 20
+  fire_protection:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  flame:
+    '1': 10
+  fortune:
+    '1': 10
+    '2': 20
+    '3': 30
+  frost_walker:
+    '1': 10
+    '2': 20
+  impaling:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  infinity:
+    '1': 10
+  knockback:
+    '1': 10
+    '2': 20
+  looting:
+    '1': 10
+    '2': 20
+    '3': 30
+  loyalty:
+    '1': 10
+    '2': 20
+    '3': 30
+  luck_of_the_sea:
+    '1': 10
+    '2': 20
+    '3': 30
+  lure:
+    '1': 10
+    '2': 20
+    '3': 30
+  mending:
+    '1': 10
+  multishot:
+    '1': 10
+  piercing:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  power:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  projectile_protection:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  protection:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  punch:
+    '1': 10
+    '2': 20
+  quick_charge:
+    '1': 10
+    '2': 20
+    '3': 30
+  respiration:
+    '1': 10
+    '2': 20
+    '3': 30
+  riptide:
+    '1': 10
+    '2': 20
+    '3': 30
+  sharpness:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  silk_touch:
+    '1': 10
+  smite:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  sweeping_edge:
+    '1': 10
+    '2': 20
+    '3': 30
+  thorns:
+    '1': 10
+    '2': 20
+    '3': 30
+  unbreaking:
+    '1': 10
+    '2': 20
+    '3': 30
+  soul_speed:
+    '1': 10
+    '2': 20
+    '3': 30
+  swift_sneak:
+    '1': 10
+    '2': 20
+    '3': 30
+  wind_burst:
+    '1': 10
+    '2': 20
+    '3': 30
+  density:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+    '5': 50
+  breach:
+    '1': 10
+    '2': 20
+    '3': 30
+    '4': 40
+  lunge:
+    '1': 10
+    '2': 20
+    '3': 30
